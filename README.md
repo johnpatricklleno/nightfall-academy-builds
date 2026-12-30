@@ -1,3 +1,5 @@
+<img src="logo.png" width="325" alt="Nightfall Academy crest">
+
 # Nightfall Academy — playtest builds
 
 You're trapped in the school at night with the Janitor. Survive until dawn.
